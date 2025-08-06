@@ -1,0 +1,6 @@
+target
+node_modules
+.vscode
+.metals
+.bsp
+**/target
